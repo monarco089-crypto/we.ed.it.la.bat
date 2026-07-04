@@ -1,0 +1,12 @@
+numpy
+torch
+clip
+llama-cpp
+tensorflow
+opencv-python
+mutagen
+scikit-learn
+sentence-transformers
+aubio
+moviepy
+ffmpeg-python
